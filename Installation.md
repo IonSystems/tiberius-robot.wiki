@@ -44,3 +44,11 @@ Description = Polyhedra connection to 8001 with logging enabled
 Driver = polyhedra with logging 
 service = 8001
 ```
+
+11. Create a new file in your home directory called `odbc.ini`, insert the following:
+```
+poly86] 
+Description = Polyhedra 8.6 
+Driver = /home/pat/poly8.6/odbc/libpolyod32.so 
+service = 8001
+```
