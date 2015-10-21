@@ -17,7 +17,8 @@ All Raspberry Pis that require database interaction require the the installation
 6. `sudo apt-get install python-pyodbc`
 7. Download Polyhedra Lite from [the official website](http://www.enea.com/Embedded-hub/downloads/freeware/Enea-Polyhedra/Enea-Polyhedra-Lite-Linux-RaspberryPi/)
 8. Extract the downloaded file and move it to your home directory.(e.g /home/pi/poly9.0)
-9. Edit /etc/odbc.ini and insert the following:
+9. Edit /etc/odbcinst.ini and insert the following:
+
 ```
 [polyhedra] 
 Description = Polyhedra ODBC driver 
@@ -28,4 +29,18 @@ Description = Polyhedra ODBC driver, with tracing
 Driver = /usr/local/lib/libpolyod32.so 
 Trace = yes 
 TraceFile = /tmp/polyodbc.log
+```
+
+10. Edit etc/odbc.ini and insert the following:
+
+```
+[8001] 
+Description = Polyhedra connection to 8001 
+Driver = polyhedra 
+service = 8001 
+
+[8001L] 
+Description = Polyhedra connection to 8001 with logging enabled 
+Driver = polyhedra with logging 
+service = 8001
 ```
