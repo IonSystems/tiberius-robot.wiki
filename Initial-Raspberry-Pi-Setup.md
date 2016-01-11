@@ -33,3 +33,7 @@ On the Raspberry Pi, by default you will boot into a desktop environment, provid
 7. Type `sudo reboot` to restart the Pi, the Pi should connect to the network upon startup.
 
 The Raspberry Pi will be assigned an IP address from DHCP.
+
+# Assigning a static IP Address
+
+1. TODO
