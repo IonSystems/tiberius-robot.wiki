@@ -36,4 +36,21 @@ The Raspberry Pi will be assigned an IP address from DHCP.
 
 # Assigning a static IP Address
 
-1. TODO
+1. Edit `/etc/network/interfaces` using `nano /etc/network/interfaces` and add the following:
+```
+   auto wlan0
+   allow-hotplug wlan0
+   iface wlan0 inet static
+   address 10.113.211.244
+   netmask 255.255.255.0
+   network 10.113.211.0
+   broadcast 255.255.255.255
+   gateway 10.113.211.0
+   wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
+This will configure network settings for WiFi.
+
+2. The Raspberry Pi will now automatically connect to WiFi with the static IP address defined above. Note that the network settings above may differ depending on the network settings.
+
+3. To configure network settings for Ethernet, do the same as above replacing the interface with eth0, and without the wpa-conf.
