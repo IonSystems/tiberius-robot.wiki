@@ -26,7 +26,13 @@ That should extract the download and move the extracted folder to your home dire
     export PATH=~/poly9.0/linux/raspi/bin/:$PATH
     ```
 
-4. You can now access the Polyhedra binaries.
+4. Add the above line to `/etc/bash.bashrc` to add the path for each session.
+    ```
+    ...
+    export PATH=~/poly9.0/linux/raspi/bin/:$PATH
+    ```
+
+5. You can now access the Polyhedra binaries.
 
 ## Installing Polyhedra Driver
 1. Download the Polyhedra Driver from the [ENEA Website](https://sites.google.com/site/polyhedradownloadsite/drivers)
