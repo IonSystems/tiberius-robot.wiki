@@ -12,7 +12,7 @@ On the Raspberry Pi, by default you will boot into a desktop environment, provid
 3. Select I2C and select yes to enable it.
 
 # Setting up a network connection
-1. Ensure the Raspberry Pi has a WiFi USB card installed.he following Wifi T cards have been tested and proven to work without any additional drivers required. Type 'ifconfig' to see the some info.
+1. Ensure the Raspberry Pi has a WiFi USB card installed.he following Wifi T cards have been tested and proven to work without any additional drivers required. Type `ifconfig` to see the some info.
 
 2. Type `sudo iwlist wlan0 scan` to scan for WiFi networks.
 
