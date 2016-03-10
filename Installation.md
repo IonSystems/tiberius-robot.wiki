@@ -14,7 +14,7 @@ All Raspberry Pis that require database interaction require the the installation
 ## Installing Polyhedra Lite
 1. Download Polyhedra Lite from the [ENEA Website](http://www.enea.com/Embedded-hub/downloads/freeware/Enea-Polyhedra/Enea-Polyhedra-Lite-Linux-RaspberryPi/)
 
-2. Extract the contents of the downloaded file, and move the folder to your home directory. This can be accomplished by running the following, although the file/folder names may be different depending on teh version you are downloading.
+2. Extract the contents of the downloaded file, and move the folder to your home directory. This can be accomplished by running the following, although the file/folder names may be different depending on the version you are downloading.
     ```
     tar -zxvf lite-linux-raspi-09.00.00.00.tar.gz
     mv -r poly9.0 ~/poly9.0/
