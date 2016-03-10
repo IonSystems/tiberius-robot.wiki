@@ -1,7 +1,7 @@
 # Development Team
 Dr Jim Herd - Project Supervisor
 
-Aidan Gallagher - SLAM
+Aidan Gallagher - Navigation
 
 Andrew Rigg - Power Management
 
