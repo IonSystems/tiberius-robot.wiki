@@ -7,4 +7,4 @@ Tiberius has a newtwork of Raspberry Pi's, each with a unique password. This pag
 | Sensors          | pi       | tiberiussenses | 192.168.2.101 |
 | Object Detection | pi       | tiberiuseyes   | 192.168.2.103 |
 | Router           | admin    | 1234           | Unknown       |
-| WiFi             | N/A      | hailtiberius   | N/A           |
+| WiFi             | 4th year design lab      | ilovemyjob   | N/A           |
