@@ -2,7 +2,7 @@ Tiberius has a newtwork of Raspberry Pi's, each with a unique password. This pag
 
 | Unit             | Username | Password       | IP Address    |
 |------------------|----------|----------------|---------------|
-| Control          | pi       | tiberiusbrain  | 192.168.2.102 |
+| Control          | pi       | raspberry  | 10.113.211.236 |
 | Database         | pi       | tiberiusmemory | 192.168.2.100 |
 | Sensors          | pi       | tiberiussenses | 192.168.2.101 |
 | Object Detection | pi       | tiberiuseyes   | 192.168.2.103 |
